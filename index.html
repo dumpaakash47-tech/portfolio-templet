@@ -3,132 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Professional Portfolio</title>
+    <title>[YOUR NAME] — Structural Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+    
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
 
-<header>
-    <div class="logo">PORTFOLIO<span>.</span></div>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-    </nav>
-
-    <button class="btn btn-outline">Resume</button>
-</header>
-
-<main>
-    <section id="home" class="hero">
-        <div class="hero-left">
-            <span class="tag">Available for Work</span>
-            <h1>Hi, I'm <span class="highlight">Your Name</span></h1>
-            <p>
-                A passionate Developer & Designer crafting high-performance, beautiful web experiences. Let's build something amazing together.
-            </p>
-            <div class="buttons">
-                <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                <a href="#projects" class="btn btn-secondary">View Work</a>
+    <div class="grid-layout">
+        <aside class="left-panel" role="complementary">
+            <div class="top-meta">
+                <div class="logo">[YOUR NAME]</div>
+                <div class="tagline">ENGINEERED RESILIENCE</div>
             </div>
-        </div>
 
-        <div class="hero-right">
-            <div class="profile-box">
-                <img src="https://via.placeholder.com/300" alt="Profile Picture">
+            <div class="profile-frame">
+                <img src="profile.jpg" alt="Black and White portrait of [YOUR NAME]" class="bw-photo" loading="lazy">
             </div>
-        </div>
-    </section>
+            
+            <h1>ARCHITECT<br>OF DATA &<br>SOFTWARE</h1>
+            
+            <nav class="brutal-nav" aria-label="Main Navigation">
+                <a href="#about" class="nav-link active" data-sec="about" aria-current="page">// 01 . PROFILE</a>
+                <a href="#skills" class="nav-link" data-sec="skills">// 02 . ARSENAL</a>
+                <a href="#projects" class="nav-link" data-sec="projects">// 03 . PROJECTS</a>
+                <a href="#trajectory" class="nav-link" data-sec="trajectory">// 04 . TRAJECTORY</a>
+            </nav>
 
-    <section id="about" class="about">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-card">
-            <div class="about-image">
-                <img src="https://via.placeholder.com/400x300" alt="About Workspace">
-            </div>
-            <div class="about-content">
-                <h3>Designing solutions, not just interfaces.</h3>
-                <p>I specialize in bridging the gap between clean code and striking visuals. With a focus on performance and accessibility, I create scalable digital products.</p>
-                <p>When I'm not coding, you can find me exploring new design trends, contributing to open-source, or learning new technologies.</p>
-            </div>
-        </div>
-    </section>
-
-    <section id="skills" class="skills">
-        <h2 class="section-title">My Skills</h2>
-        <div class="skill-grid">
-            <div class="skill-card"><h3>HTML5</h3></div>
-            <div class="skill-card"><h3>CSS3</h3></div>
-            <div class="skill-card"><h3>JavaScript</h3></div>
-            <div class="skill-card"><h3>React</h3></div>
-            <div class="skill-card"><h3>Node.js</h3></div>
-            <div class="skill-card"><h3>Git & GitHub</h3></div>
-            <div class="skill-card"><h3>UI/UX Design</h3></div>
-            <div class="skill-card"><h3>Tailwind CSS</h3></div>
-        </div>
-    </section>
-
-    <section id="projects" class="projects">
-        <h2 class="section-title">Featured Projects</h2>
-        <div class="project-grid">
-            <div class="project-card">
-                <div class="project-img-placeholder"></div>
-                <div class="project-info">
-                    <h3>E-Commerce Platform</h3>
-                    <p>A full-stack online store with secure payment integration and dynamic inventory tracking.</p>
+            <div class="bottom-meta">
+                <p><strong>[LOC: XYZ] — B.TECH CSE</strong></p>
+                <p>Graduation Matrix: 202X</p>
+                <div class="cta-group">
+                    <a href="mailto:your.email@example.com" class="brutal-cta">INITIATE CONTACT ↗</a>
+                    <a href="resume.pdf" target="_blank" rel="noopener noreferrer" class="brutal-cta secondary">DOWNLOAD RESUME ↓</a>
                 </div>
             </div>
-            <div class="project-card">
-                <div class="project-img-placeholder"></div>
-                <div class="project-info">
-                    <h3>Dashboard App</h3>
-                    <p>Real-time analytics portal displaying complex datasets through beautiful interactive charts.</p>
+        </aside>
+
+        <main class="right-panel">
+            
+            <section id="about" class="content-block">
+                <div class="block-header">
+                    <span class="index" aria-hidden="true">01 /</span>
+                    <h2 class="block-title">PROFILE</h2>
                 </div>
-            </div>
-            <div class="project-card">
-                <div class="project-img-placeholder"></div>
-                <div class="project-info">
-                    <h3>AI Image SaaS</h3>
-                    <p>A creative cloud service powered by modern APIs to generate assets instantly.</p>
+                <div class="block-body">
+                    <p class="lead-text">
+                        Operating effectively at the intersection of logic, database design, and web deployment layers. I build functional workflows that convert complex parameters into clean, performant outputs.
+                    </p>
+                    <p>
+                        My experience covers building intelligent automated virtual frameworks, structured real-time analytics engines, predictive database models, and modern frontend application spaces.
+                    </p>
                 </div>
-            </div>
-        </div>
-    </section>
+            </section>
 
-    <section id="education" class="education">
-        <h2 class="section-title">Education & Experience</h2>
-        <div class="edu-timeline">
-            <div class="edu-card">
-                <span class="date">2022 - Present</span>
-                <h3>B.S. in Computer Science</h3>
-                <p>University Name — Focus on Software Engineering and Systems Architecture.</p>
-            </div>
-            <div class="edu-card">
-                <span class="date">2020 - 2022</span>
-                <h3>Frontend Developer Intern</h3>
-                <p>Tech Company X — Built responsive user interfaces and optimized web app performance.</p>
-            </div>
-        </div>
-    </section>
+            <section id="skills" class="content-block">
+                <div class="block-header">
+                    <span class="index" aria-hidden="true">02 /</span>
+                    <h2 class="block-title">TECH ARSENAL</h2>
+                </div>
+                <div class="block-body">
+                    <div class="brutal-skills-grid">
+                        <div class="skill-row">
+                            <span class="skill-name">C Programming</span>
+                            <span class="skill-details">Algorithms / Data Structures / System Design</span>
+                        </div>
+                        <div class="skill-row">
+                            <span class="skill-name">Python & Web Dev</span>
+                            <span class="skill-details">ES6+ JavaScript / React.js / HTML5 / CSS3 Layouts</span>
+                        </div>
+                        <div class="skill-row">
+                            <span class="skill-name">Database Architecture</span>
+                            <span class="skill-details">SQL / NoSQL Modeling / Data Pipelines</span>
+                        </div>
+                        <div class="skill-row">
+                            <span class="skill-name">System Administration</span>
+                            <span class="skill-details">Git / GitHub VCS / Operating Systems</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
-    <section id="contact" class="contact">
-        <h2 class="section-title">Let's Connect</h2>
-        <div class="contact-box">
-            <h3>Have a project in mind?</h3>
-            <p>I'm always open to discussing new opportunities, freelance work, or partnerships.</p>
-            <a href="mailto:your.email@example.com" class="btn btn-primary">Say Hello</a>
-        </div>
-    </section>
-</main>
+            <section id="projects" class="content-block">
+                <div class="block-header">
+                    <span class="index" aria-hidden="true">03 /</span>
+                    <h2 class="block-title">FEATURED WORK</h2>
+                </div>
+                <div class="block-body">
+                    <article class="brutal-project-card">
+                        <div class="project-info">
+                            <span class="project-meta">[PROJECT CATEGORY]</span>
+                            <h3>[PROJECT NAME]</h3>
+                            <p>[Enter brief, punchy definition of your application layout system and core functionality here.]</p>
+                            <div class="project-tags">
+                                <span>React v18</span>
+                                <span>TypeScript</span>
+                                <span>Tailwind CSS</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/your-username/your-repo" target="_blank" rel="noopener noreferrer" class="project-action-btn">
+                            VIEW CODE ↗
+                        </a>
+                    </article>
+                </div>
+            </section>
 
-<footer>
-    <p>&copy; 2026 Your Name. All rights reserved.</p>
-</footer>
+            <section id="trajectory" class="content-block">
+                <div class="block-header">
+                    <span class="index" aria-hidden="true">04 /</span>
+                    <h2 class="block-title">TRAJECTORY</h2>
+                </div>
+                <div class="block-body">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="time-meta">MM 20XX — MM 20XX</div>
+                            <div class="time-details">
+                                <h3>[Position Title Placeholder]</h3>
+                                <h4>[Company / Organization Name]</h4>
+                                <p>Handled interface components optimization tracks, collaborative development practices, and modular layout engineering workflows.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="time-meta">20XX — 20XX</div>
+                            <div class="time-details">
+                                <h3>B.Tech Candidate (CSE)</h3>
+                                <h4>[University Name Placeholder]</h4>
+                                <p>Acquiring architectural foundational skills covering software engineering paradigms, database methodologies, logic systems, and technical design models.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
 
+            <footer class="brutal-footer">
+                <span>&copy; 2026 [YOUR NAME]</span>
+                <div class="footer-socials">
+                    <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GITHUB</a>
+                    <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer">LINKEDIN</a>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
